@@ -1,0 +1,90 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background: #dcdcdc;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor */
+.container {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.15);
+}
+
+/* Títulos */
+h1, h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Botones formularios */
+.btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background-color: #1E88E5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* Botones index */
+.btn-square {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    aspect-ratio: 1 / 1;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+}
+
+/* Colores index */
+.btn-blue {
+    background-color: #ba1ee5;
+}
+
+.btn-green {
+    background-color: #4CAF50;
+}
+
+/* Línea de botones del index */
+.btn-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+/* Inputs formularios */
+input {
+    width: 90%;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.success { color: green; font-weight: bold; }
+.error { color: red; font-weight: bold; }
+
+a.back {
+    text-decoration: none;
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+}
